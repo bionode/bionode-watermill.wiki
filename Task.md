@@ -42,3 +42,14 @@ function actionCreator(resolvedProps) {
    return ws
 }
 ```
+
+> *Note*
+> 
+> With assignment destructuring, you can write cleaner action creators.
+
+
+## Input and Output
+
+## Resolution
+
+## Task Lifecycle
